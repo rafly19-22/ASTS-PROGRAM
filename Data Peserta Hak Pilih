@@ -1,0 +1,56 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://asmifrs.github.io/astspplg/hakpilih.html
+Subject: Data Peserta Hak Pilih
+Date: Tue, 28 Oct 2025 09:54:33 +0700
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--yaAUfagbMUcaXfxwigfCuJUKrrNT9W9Ujhq7Ejys9G----"
+
+
+------MultipartBoundary--yaAUfagbMUcaXfxwigfCuJUKrrNT9W9Ujhq7Ejys9G----
+Content-Type: text/html
+Content-ID: <frame-C8868382C2798E163F77EFF372F0DC00@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://asmifrs.github.io/astspplg/hakpilih.html
+
+<!DOCTYPE html><html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-898fb792-deb3-4ded-9ac6-3c7c2017ed41@mhtml.blink" />
+  
+  <title>Data Peserta Hak Pilih</title>
+  
+</head>
+<body>
+
+<h2>Data Peserta Hak Pilih</h2>
+<table id="tabelData">
+  <tbody><tr>
+    <th>Nomor</th>
+    <th>Nama Lengkap</th>
+    <th>Umur</th>
+    <th>Status</th>
+    <th>Hak Pilih</th>
+  </tr>
+<tr><td>1</td><td>m.rafly taufik putra</td><td>15</td><td>belum menikah</td><td>Tidak Dapat</td></tr><tr><td>2</td><td>dzakir</td><td>15</td><td>belum menikah</td><td>Tidak Dapat</td></tr><tr><td>3</td><td>arman </td><td>16</td><td>belum menikah</td><td>Tidak Dapat</td></tr><tr><td>4</td><td>rizal</td><td>16</td><td>belum menikah</td><td>Tidak Dapat</td></tr><tr><td>5</td><td>arya</td><td>16</td><td>belum menikah</td><td>Tidak Dapat</td></tr></tbody></table>
+
+
+
+
+
+</body></html>
+------MultipartBoundary--yaAUfagbMUcaXfxwigfCuJUKrrNT9W9Ujhq7Ejys9G----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-898fb792-deb3-4ded-9ac6-3c7c2017ed41@mhtml.blink
+
+@charset "utf-8";
+
+body { font-family: Arial, sans-serif; margin: 20px; }
+
+h2 { color: rgb(51, 51, 51); }
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+
+th, td { border: 1px solid rgb(85, 85, 85); padding: 8px; text-align: center; }
+
+th { background-color: rgb(242, 242, 242); }
+------MultipartBoundary--yaAUfagbMUcaXfxwigfCuJUKrrNT9W9Ujhq7Ejys9G------
